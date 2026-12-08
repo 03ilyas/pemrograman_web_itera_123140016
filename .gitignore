@@ -1,2 +1,9 @@
 ﻿
 *.egg-info/
+
+venv/
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+node_modules/
